@@ -1,8 +1,8 @@
 /* All the words and picture lists live here. v: marks a video. `rows` is the layout of a project page.
    PROJECTS float on the first screen. MORE follow them; `quiet` keeps a project in the index only. */
 const PROJECTS = [
- {id:'india-in-paris', tags:'experience print film campaign', name:'india in paris', what:'an event promoting indian fashion during paris fashion week', who:'still life', at:'Hynd Design', year:'2026', when:'september 2026', role:'art direction and campaign visuals',
-  intro:'editorial visuals and archival art direction for the india in paris pop up during paris fashion week. built around soft light, texture, and negative space so the pieces stayed front and center.',
+ {id:'india-in-paris', tags:'experience print film campaign', name:'india in paris', what:'an event promoting indian fashion during paris fashion week', who:'still life', at:'Hynd Design', year:'2026', when:'paris fashion week, september 2026', role:'campaign direction and brand visualisation',
+  intro:'built the editorial direction and archival visual world for the india in paris pop up. shaped a restrained, gallery led aesthetic that positioned indian design on a global fashion calendar without leaning on predictable cultural tropes.',
   bg:'#d21f1b', ink:'#ffffff', cover:'paris-stitched',
   thread:'india as it looks now.',
   brief:'an event held to promote indian fashion during paris fashion week. on 29 and 30 september 2026, still life brought independent indian labels, resa and kalawi & co. among them, to balcony, paris: two days of presentations, installations and conversations. everything around it had to say contemporary india without leaning on the clichés.',
@@ -24,8 +24,8 @@ const PROJECTS = [
   call:'the state is the picture. each pack carries the outline of where its ingredient comes from, painted with the landscape and the crop inside it, and each product owns a colour you can spot from the end of the aisle.',
   made:['packaging across the range','illustrated state maps','colour pairs for each product'],
   rows:[['niraam-1','niraam-6','niraam-3'],['niraam-7','niraam-8'],['niraam-5','niraam-10','niraam-9','niraam-4']]},
- {id:'mabelle', tags:'identity print', name:'mabelle', what:'boxes, cups, bags and stickers for a bakery', who:'eggless bakery', at:'Hynd Design', year:'2026', when:'november 2026', role:'packaging illustration',
-  intro:'a tileable cup sleeve illustration mapping kolkata’s riverfront in one continuous wrap, connecting victoria memorial, howrah bridge, and the mabelle storefront.',
+ {id:'mabelle', tags:'identity print', name:'mabelle', what:'boxes, cups, bags and stickers for a bakery', who:'eggless bakery', at:'Hynd Design', year:'2026', when:'november 2026', role:'brand storytelling and packaging visualisation',
+  intro:'turned an everyday retail touchpoint into a signature brand asset. conceptualised a continuous wrap cup sleeve illustration linking victoria memorial, howrah bridge, and the mabelle storefront to root the brand firmly in kolkata culture.',
   bg:'#5a0f1c', ink:'#ffc9d2', cover:'mabelle-4',
   thread:'kolkata, in a cake box.',
   brief:'a full set of packaging, from an 8 oz cup to a cake box, that people would want to be seen carrying.',
@@ -69,8 +69,8 @@ const PROJECTS = [
   call:'dress it like a shoe you would want anyway. a confident script with a swash that moves like a stride, on burgundy, deep teal and butter.',
   made:['brand guidelines','logo rules and lockups','colour palette','patterns for tissue, tape and box interiors'],
   rows:[['juto-teal','juto-pattern','juto-bone'],['juto-colour'],['juto-stripe']]},
- {id:'perimas', tags:'social film', name:'perima’s', what:'a month of social, start to finish', who:'restaurant, kolkata', at:'Independent', year:'2026', when:'2026', role:'social media and video',
-  intro:'content direction and video editing for the kolkata bistro, including the spinners reel series built for sharper pacing and a local point of view.',
+ {id:'perimas', tags:'social film', name:'perima’s', what:'a month of social, start to finish', who:'restaurant, kolkata', at:'Independent', year:'2026', when:'2026', role:'brand voice and content strategy',
+  intro:'defined social positioning and recurring content ip for the kolkata bistro. conceptualised and directed the spinners series to build a recognizable local voice and stronger audience recall.',
   bg:'#4d5428', ink:'#fbe9b4', cover:'perimas-drink', film:'perimas-spinners',
   thread:'the people are the menu.',
   brief:'perima’s wanted its kitchen and its regulars on instagram. i ran the account on my own for one focused month.',
@@ -106,8 +106,8 @@ const MORE = [
   thread:'kit that looks as fast as it plays.', brief:'astor comes from a family that has made sports equipment since the 1930s. the catalogue had to feel premium and athletic, and still be easy to order from.', call:'black pages, one stick to a page, and a flash of neon only where you need to look. the specs sit in the same place every time.', made:['15-page catalogue','athlete series','product and campaign reels'],
   credit:'athlete photographs belong to their photographers. layouts and edits are mine.',
   ig:'https://www.instagram.com/astor.hockey/', rows:[['astor-stick','v:astor-hobby','astor-a138'],['astor-01','astor-04','astor-12'],['astor-a139','v:astor-loop','astor-a141'],['astor-03','astor-05','astor-08','astor-10'],['astor-a142','astor-14'],['astor-02']]},
- {id:'outside-the-lines', tags:'identity film', name:'outside the lines', what:'a typeface drawn by hand', who:'art brand', at:'Hynd Design', year:'2026', when:'november 2026', role:'web direction concept',
-  intro:'an ecommerce concept built like an independent gallery around one core idea: art was never meant to be neat. warm neutrals, raw artwork, and loose editorial rhythm.', bg:'#f1efe9', ink:'#111', cover:'otl-reel-poster', film:'otl-reel',
+ {id:'outside-the-lines', tags:'identity film', name:'outside the lines', what:'a typeface drawn by hand', who:'art brand', at:'Hynd Design', year:'2026', when:'november 2026', role:'brand architecture and digital flagship direction',
+  intro:'defined the brand philosophy, collection structure, and gallery inspired ecommerce concept for an independent art brand. anchored the entire visual system in one clear point of view: art was never meant to be neat.', bg:'#f1efe9', ink:'#111', cover:'otl-reel-poster', film:'otl-reel',
   thread:'keep the wobble.', brief:'an art brand that needed its own handwriting, usable at any size.', call:'draw it, trace it, and stop before it gets too neat.', made:['hand-drawn letters','working font','process reel'],
   rows:[['v:otl-reel','otl-type']]},
  {id:'patinique', quiet:1, tags:'identity print', name:'patinique', what:'shoe boxes and brand board', who:'footwear', at:'Hynd Design', year:'2026', bg:'#3a171c', ink:'#cfe0ea', cover:'patinique-blue',
@@ -163,6 +163,6 @@ const FILMS = [
 
 /* work listed in words only, under the index */
 const ALSO=[
- ['tanisha murarka','editorial design and mockups','affirmation flashcards and product mockups laid out for clear reading and calm pacing across print and social.','2026'],
- ['l’oréal brandstorm 2025','brand strategy','consumer insights and a digital first product concept built around men’s beauty innovation.','2025'],
- ['essec x global brands','digital marketing challenge','campaign planning and channel analysis across seo, ppc, and performance tracking.','2025']];
+ ['tanisha murarka','product positioning and visual system','translated a personal brand into a cohesive physical product line. built the visual language, editorial card layouts, and launch mockups for an affirmation deck designed for clarity and repeat engagement.','2026'],
+ ['l’oréal brandstorm 2025','brand management and category innovation','developed a digital first men’s beauty innovation concept grounded in consumer insights, category white space, and go to market strategy.','2025'],
+ ['essec x global brands','brand growth and performance strategy','built a full funnel digital marketing plan balancing brand equity with measurable acquisition across seo, paid search, and campaign analytics.','2025']];
