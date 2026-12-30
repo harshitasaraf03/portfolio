@@ -93,9 +93,9 @@ const MORE = [
   thread:'explain the machine by how it feels.', brief:'a very technical french treatment. people had to understand it before they would book it.', call:'less science lecture, more “what will this do for me”. i ran the account on my own, start to finish.', made:['social strategy','shoots, edits and design','posting and running the account','launch event support'],
   ig:'https://www.instagram.com/lpgendermologie_sgmy', rows:[['lpg-booth','lpg-us'],['v:lpg-reel2','v:lpg-reel1','v:lpg-reel4','v:lpg-reel5','v:lpg-reel3'],['lpg-stage']],
   wall:{title:'from the feed, 2025', posts:[['lpg-ig01','reel/DPi0LFgkUgP'],['lpg-ig02','reel/DPdrB37kwBk'],['lpg-ig03','reel/DPRD8jtE8ji'],['lpg-ig04','reel/DPGYNZDE4lI'],['lpg-ig05','reel/DPBSNwJE70t'],['lpg-ig06','reel/DOx18vHEa2-'],['lpg-ig07','reel/DOsve4rE_H1'],['lpg-ig08','p/DOnl2xvExN_'],['lpg-ig09','reel/DOf28oBE2-m'],['lpg-ig10','reel/DOdhOVNlJyg'],['lpg-ig11','reel/DOatW1Ck3C_'],['lpg-ig12','reel/DOVjrxNExO7'],['lpg-ig13','p/DON2fNIk0h1'],['lpg-ig14','reel/DOIzKw0k9P3'],['lpg-ig15','reel/DODeIsEkwy4'],['lpg-ig16','reel/DN2hAZpZmY-'],['lpg-ig17','p/DNxcmsHZoKI'],['lpg-ig18','reel/DNsNubUZq-L'],['lpg-ig19','reel/DNnIwoCB0t6'],['lpg-ig20','reel/DNh5I2fhDMa'],['lpg-ig21','reel/DNFWgSySsLo'],['lpg-ig22','reel/DNARsOISl2P'],['lpg-ig23','reel/DMcffo8hlGY']]}},
- {id:'hynd-reveal', tags:'film campaign', name:'hynd website reveal', short:'hynd reveal', what:'animation', who:'hynd design’s own launch', at:'Hynd Design', year:'2026', bg:'#77756d', ink:'#fff', cover:'hynd-reveal-poster', film:'hynd-claw',
-  thread:'make them wait for it.', brief:'announce the new hynd website in a way people would watch to the end.', call:'a claw machine picks the site up for you.', made:['concept','animation','edit'],
-  rows:[['v:hynd-reveal']]},
+ {id:'hynd-reveal', tags:'identity film campaign', name:'brand launches', what:'a website reveal and a hand-drawn typeface', who:'hynd design and outside the lines', at:'Hynd Design', year:'2026', bg:'#77756d', ink:'#fff', cover:'hynd-reveal-poster', film:'hynd-claw',
+  thread:'make them wait for it.', brief:'a studio with a new website to show off, and an art brand that needed its own handwriting.', call:'for hynd, a claw machine picks the site up for you. for outside the lines, letters drawn by hand and left with their wobble.', made:['hynd: concept, animation and edit','outside the lines: brand architecture and digital flagship direction','a working hand-drawn font and its process reel'],
+  rows:[['v:hynd-reveal','v:otl-reel','otl-type']]},
  {id:'invitations', tags:'experience film print', name:'invitations', what:'weddings, anniversaries and everything in between', who:'families and friends', at:'Personal', year:'2024 to 2026', bg:'#3d0a3a', ink:'#f4dcc0', cover:'gk-globe-poster', film:'gk-globe',
   thread:'the party starts at the invite.', brief:'every family wants an invite nobody else has sent.', call:'treat each event as its own small brand, with a monogram, a world and a countdown.', made:['animated and 3d invites','save the dates and countdowns','monograms','welcome boards and menu cards'],
   rows:[['v:gk-globe','inv-save','v:inv-three'],['mehendi-easel','inv-bridal','v:inv-home','inv-rakhi'],['inv-band','v:inv-path','inv-begin'],['gk-melodies','v:gk-reminder','gk-menu-1']]},
@@ -103,9 +103,6 @@ const MORE = [
   thread:'kit that looks as fast as it plays.', brief:'a sports catalogue that feels premium and is still easy to order from.', call:'black pages, one stick to a page, and a flash of neon only where you need to look.', made:['15-page catalogue','athlete series','product and campaign reels'],
   credit:'athlete photographs belong to their photographers. layouts and edits are mine.',
   ig:'https://www.instagram.com/astor.hockey/', rows:[['astor-stick','v:astor-hobby','astor-a138'],['astor-01','astor-04','astor-12'],['astor-a139','v:astor-loop','astor-a141'],['astor-03','astor-05','astor-08','astor-10'],['astor-a142','astor-14'],['astor-02']]},
- {id:'outside-the-lines', tags:'identity film', name:'outside the lines', what:'a typeface drawn by hand', who:'art brand', at:'Hynd Design', year:'2026', when:'november 2026', role:'brand architecture and digital flagship direction', bg:'#f1efe9', ink:'#111', cover:'otl-reel-poster', film:'otl-reel',
-  thread:'keep the wobble.', brief:'an art brand that needed its own handwriting, usable at any size.', call:'draw it, trace it, and stop before it gets too neat.', made:['hand-drawn letters','working font','process reel'],
-  rows:[['v:otl-reel','otl-type']]},
  {id:'patinique', quiet:1, tags:'identity print', name:'patinique', what:'shoe boxes and brand board', who:'footwear', at:'Hynd Design', year:'2026', bg:'#3a171c', ink:'#cfe0ea', cover:'patinique-blue',
   thread:'one box, one coloured edge.', brief:'packaging for a footwear label that should feel collected, not disposable.', call:'a deep maroon box with a single line of colour around every edge. change the line and you have a new box.', made:['shoe box designs','brand board'],
   rows:[['patinique-blue','patinique-pink'],['patinique-stripe','patinique-board']]},
@@ -142,7 +139,7 @@ const THROUGH = [
 ];
 
 const FILMS = [
- ['hynd-reveal','hynd website reveal','animation'],
+ ['hynd-reveal','brand launches','hynd website reveal'],
  ['paris-process','india in paris','how the poster was made'],
  ['perimas-spinners','perima’s','spinners, episode one'],
  ['poorna-film','poorna','launch film'],
@@ -152,7 +149,7 @@ const FILMS = [
  ['lpg-reel4','lpg endermologie','vitality, stress, sleep'],
  ['tua-people','tua','launch night'],
  ['astor-hobby','astor','her hobby is hockey'],
- ['otl-reel','outside the lines','a typeface, start to finish'],
+ ['otl-reel','brand launches','outside the lines, a typeface start to finish'],
  ['kalawi-4','still life','motion poster for kalawi & co.'],
  ['resa-s3','still life','resa, cut from supplied photographs']
 ];
