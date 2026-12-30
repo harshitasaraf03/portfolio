@@ -159,6 +159,5 @@ const FILMS = [
 
 /* work listed in words only, under the index */
 const ALSO=[
- ['tanisha murarka','product positioning and visual system','2026'],
  ['l’oréal brandstorm','brand management and category innovation','2025'],
  ['essec x global brands','brand growth and performance strategy','2025']];
